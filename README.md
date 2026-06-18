@@ -63,9 +63,6 @@ The app will run at http://localhost:3000
 🤝 Contributing
 Feel free to open issues or submit pull requests. Contributions are welcome!
 
-Contact
-GitHub: @Poojaphatak
-LinkedIn: [Pooja Phatak](https://www.linkedin.com/in/pooja-phatak-714ab0344/)
 
 📄 License
 This project is licensed under the MIT License
